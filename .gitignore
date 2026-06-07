@@ -1,0 +1,11 @@
+# PyInstaller 构建输出
+/build/
+/dist/
+*.spec
+
+# 运行时日志
+/logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
