@@ -9,3 +9,10 @@
 # Python 缓存
 __pycache__/
 *.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# 根目录零散日志
+*.log
